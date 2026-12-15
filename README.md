@@ -13,7 +13,7 @@ The framework combines three complementary stages:
 - **Full-resolution subpixel refinement:** Local correlation on the original image grid using the proposed SubpixelCorr module to refine fine-scale displacement estimates.
 
 ## Framework
-
+![Overall architecture of MM-DIC](figures/MM-DIC.png)
 The overall framework consists of global correspondence estimation, half-resolution recurrent refinement, and full-resolution subpixel refinement.
 
 ## Repository Status
